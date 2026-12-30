@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://play.goyu.studio/sitemap.xml

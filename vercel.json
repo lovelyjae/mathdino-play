@@ -20,6 +20,60 @@
           "value": "camera=(self), microphone=(self), geolocation=(), payment=(), usb=()"
         }
       ]
+    },
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://play.goyu.studio/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/mathdino.html",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://play.goyu.studio/mathdino.html>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/mathforce.html",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://play.goyu.studio/mathforce.html>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/words.html",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://play.goyu.studio/words.html>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/color.html",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://play.goyu.studio/color.html>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/worksheet.html",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://play.goyu.studio/worksheet.html>; rel=\"canonical\""
+        }
+      ]
     }
   ]
 }
